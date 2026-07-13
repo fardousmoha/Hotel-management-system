@@ -1,0 +1,5 @@
+# Deny access to uploads PHP execution
+<FilesMatch "\.php$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
